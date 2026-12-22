@@ -1,0 +1,4 @@
+package Battery
+
+class AuthInterceptor {
+}

@@ -1,0 +1,4 @@
+package battery
+
+class BatterySummary {
+}
